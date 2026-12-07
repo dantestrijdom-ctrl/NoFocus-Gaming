@@ -1,1 +1,2 @@
-# NoFocus-Gaming
+# nofocus-gaming
+
